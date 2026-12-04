@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="Jokul-Kawa — Spatial Computing, Visual SLAM &amp; AI Full-Stack">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <radialGradient id="glow-cyan" cx="76%" cy="46%" r="38%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="traj-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="0.5" y="0.5" width="959" height="239" rx="16" fill="url(#bg-dark)" stroke="#1E293B" stroke-width="1"/>
+  <rect x="1" y="1" width="958" height="238" rx="15" fill="url(#grid-dark)" opacity="0.55"/>
+  <rect x="1" y="1" width="958" height="238" rx="15" fill="url(#glow-cyan)"/>
+
+  <!-- Top hairline accent -->
+  <rect x="44" y="34" width="64" height="3" rx="1.5" fill="url(#accent-line)"/>
+
+  <!-- Left typography -->
+  <text x="44" y="88" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">Jokul-Kawa</text>
+  <text x="44" y="122" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Spatial Computing · Visual SLAM &amp; VIO · AI Full-Stack Engineering</text>
+  <text x="44" y="150" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" opacity="0.9">连接底层视觉几何与硬件采集管线，打磨可验证的 3D 交互产品与 AI 工作流</text>
+
+  <!-- Pill tags -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="44" y="176" width="136" height="28" rx="14" fill="#0EA5E9" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="112" y="194" text-anchor="middle" fill="#7DD3FC">SLAM / GTSAM</text>
+
+    <rect x="190" y="176" width="138" height="28" rx="14" fill="#6366F1" fill-opacity="0.16" stroke="#818CF8" stroke-opacity="0.45"/>
+    <text x="259" y="194" text-anchor="middle" fill="#C7D2FE">Quest 3 / A1088</text>
+
+    <rect x="338" y="176" width="154" height="28" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="415" y="194" text-anchor="middle" fill="#6EE7B7">3D Web / TLA+ / AI</text>
+  </g>
+
+  <!-- Right geometric illustration: Isometric Spatial Grid + Camera Frustum + SLAM Trajectory + Point Cloud -->
+  <g transform="translate(565, 22)">
+    <!-- Isometric ground plane -->
+    <polygon points="175,188 325,138 195,94 45,144" fill="#0F172A" fill-opacity="0.55" stroke="#334155" stroke-width="1"/>
+    <line x1="82.5" y1="131.5" x2="212.5" y2="175.5" stroke="#1E293B" stroke-width="1"/>
+    <line x1="120" y1="119" x2="250" y2="163" stroke="#1E293B" stroke-width="1"/>
+    <line x1="157.5" y1="106.5" x2="287.5" y2="150.5" stroke="#1E293B" stroke-width="1"/>
+    <line x1="88" y1="158.5" x2="238" y2="108.5" stroke="#1E293B" stroke-width="1"/>
+    <line x1="131.5" y1="173" x2="281.5" y2="123" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Sparse map point cloud -->
+    <g fill="#38BDF8" opacity="0.72">
+      <circle cx="96" cy="54" r="2.2"/>
+      <circle cx="122" cy="40" r="1.8"/>
+      <circle cx="152" cy="34" r="2.5"/>
+      <circle cx="188" cy="48" r="2"/>
+      <circle cx="232" cy="36" r="2.4"/>
+      <circle cx="268" cy="52" r="1.8"/>
+      <circle cx="298" cy="70" r="2.2"/>
+      <circle cx="250" cy="74" r="1.7"/>
+      <circle cx="144" cy="70" r="1.8"/>
+      <circle cx="82" cy="86" r="2"/>
+      <circle cx="312" cy="102" r="1.8"/>
+    </g>
+    <g fill="#34D399" opacity="0.78">
+      <circle cx="174" cy="24" r="2"/>
+      <circle cx="212" cy="60" r="2.3"/>
+      <circle cx="282" cy="40" r="2"/>
+      <circle cx="114" cy="78" r="1.6"/>
+      <circle cx="262" cy="96" r="2"/>
+    </g>
+
+    <!-- Observation rays from camera pose to landmarks -->
+    <g stroke="#38BDF8" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.38">
+      <line x1="196" y1="112" x2="152" y2="34"/>
+      <line x1="196" y1="112" x2="232" y2="36"/>
+      <line x1="196" y1="112" x2="212" y2="60"/>
+      <line x1="196" y1="112" x2="268" y2="52"/>
+    </g>
+
+    <!-- Smooth VIO / SLAM trajectory spline -->
+    <path d="M 74 146 C 110 140, 126 118, 152 122 C 176 126, 178 118, 196 112 C 224 103, 248 116, 286 92"
+          fill="none" stroke="url(#traj-grad)" stroke-width="2.6" stroke-linecap="round"/>
+
+    <!-- Keyframe nodes along trajectory -->
+    <circle cx="74" cy="146" r="4" fill="#38BDF8" stroke="#0B1120" stroke-width="1.5"/>
+    <circle cx="136" cy="122" r="4" fill="#60A5FA" stroke="#0B1120" stroke-width="1.5"/>
+    <circle cx="242" cy="108" r="4" fill="#818CF8" stroke="#0B1120" stroke-width="1.5"/>
+    <circle cx="286" cy="92" r="4.5" fill="#34D399" stroke="#0B1120" stroke-width="1.5"/>
+
+    <!-- Active camera frustum at (196, 112) -->
+    <g stroke="#F8FAFC" stroke-width="1.4" fill="none" stroke-linejoin="round">
+      <polygon points="196,112 222,82 240,94" fill="#38BDF8" fill-opacity="0.16"/>
+      <polygon points="196,112 240,94 232,118" fill="#818CF8" fill-opacity="0.14"/>
+      <line x1="222" y1="82" x2="214" y2="106" stroke-opacity="0.6"/>
+      <line x1="214" y1="106" x2="232" y2="118" stroke-opacity="0.6"/>
+      <line x1="196" y1="112" x2="214" y2="106" stroke-opacity="0.6"/>
+    </g>
+    <circle cx="196" cy="112" r="5" fill="#F8FAFC" stroke="#38BDF8" stroke-width="2"/>
+
+    <!-- Mini coordinate triad -->
+    <g transform="translate(52, 168)" font-family="ui-monospace, monospace" font-size="9" font-weight="700">
+      <line x1="0" y1="0" x2="22" y2="-8" stroke="#F87171" stroke-width="1.6"/>
+      <line x1="0" y1="0" x2="18" y2="10" stroke="#34D399" stroke-width="1.6"/>
+      <line x1="0" y1="0" x2="0" y2="-22" stroke="#38BDF8" stroke-width="1.6"/>
+      <text x="25" y="-6" fill="#F87171">X</text>
+      <text x="21" y="14" fill="#34D399">Y</text>
+      <text x="-3" y="-26" fill="#38BDF8">Z</text>
+    </g>
+  </g>
+</svg>
